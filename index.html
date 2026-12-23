@@ -36,6 +36,7 @@ article p{font-size:.95rem}
 article{display:flex;flex-direction:column}
 .open{margin-top:auto;padding-top:14px;align-self:flex-start;font-weight:bold;font-size:.95rem}
 .job{margin:8px 0 6px;font-size:.95rem}
+article video{display:block;width:100%;max-width:340px;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:6px;margin-bottom:14px;background:#111}
 .links{display:flex;flex-wrap:wrap;gap:8px 18px}
 .tags{font-size:.82rem;color:var(--soft);margin:0}
 .certs{list-style:none;padding:0;margin:16px 0 12px}
@@ -57,6 +58,7 @@ footer{padding-top:40px;padding-bottom:48px;font-size:.88rem;color:var(--soft)}
     <a href="#volunteering">Volunteering</a>
     <a href="#reports">Reports</a>
     <a href="#investigations">Investigations</a>
+    <a href="#hardware">Hardware</a>
     <a href="#code">Code</a>
     <a href="#ctfs">CTFs</a>
     <a href="#certifications">Certifications</a>
@@ -123,6 +125,19 @@ footer{padding-top:40px;padding-bottom:48px;font-size:.88rem;color:var(--soft)}
   </div>
 </section>
 
+<section id="hardware">
+  <h2>Hardware</h2>
+  <div class="grid">
+    <article>
+      <video controls muted playsinline preload="none" poster="greenhouse-poster.jpg" width="720" height="960" aria-label="I cover the light sensor and the grow light turns on"><source src="greenhouse-light.mp4" type="video/mp4"></video>
+      <h3>Automated greenhouse</h3>
+      <p>A circuit I built around an ESP32. It measures temperature, humidity, light and soil moisture, waters the plant when the soil is dry and adds light when it is dark. In the video I cover the light sensor and the red light turns on.</p>
+      <p class="tags">ESP32, C++, sensors, electronics</p>
+      <a class="open" href="https://github.com/spowk/greenhouse" aria-label="See the project: Automated greenhouse">See the project</a>
+    </article>
+  </div>
+</section>
+
 <section id="code">
   <h2>Tools and software</h2>
   <div class="grid">
@@ -137,6 +152,18 @@ footer{padding-top:40px;padding-bottom:48px;font-size:.88rem;color:var(--soft)}
       <p>A university project: a website where users register, search for movies, and leave ratings and reviews.</p>
       <p class="tags">PHP, MySQL</p>
       <a class="open" href="https://github.com/spowk/MovieDB" aria-label="See the code: MovieDB">See the code</a>
+    </article>
+    <article>
+      <h3>Met-Library</h3>
+      <p>A desktop program for a small library, with hashed passwords, account lock-out and separate access for librarians and students.</p>
+      <p class="tags">Java, Swing, JUnit</p>
+      <a class="open" href="https://github.com/spowk/met-library" aria-label="See the code: Met-Library">See the code</a>
+    </article>
+    <article>
+      <h3>Decision tree against neural network</h3>
+      <p>Two AI algorithms written from scratch and compared on the same data, for accuracy, speed and how well they explain their answers.</p>
+      <p class="tags">Python, NumPy, machine learning</p>
+      <a class="open" href="https://github.com/spowk/iris-ai" aria-label="See the code: Decision tree against neural network">See the code</a>
     </article>
   </div>
 </section>
