@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Filippos Sotiropoulos | Portfolio</title>
+<meta name="description" content="Security reports, investigations, code and certifications by Filippos Sotiropoulos.">
+<style>
+:root{--bg:#f7f8f6;--card:#fff;--ink:#1c2421;--soft:#55615c;--line:#d8deda;--accent:#0b6b50}
+@media (prefers-color-scheme:dark){:root{--bg:#111614;--card:#19201d;--ink:#e8eeeb;--soft:#a3b0aa;--line:#2d3833;--accent:#5fd3ac}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Verdana,"Segoe UI",sans-serif}
+main,header,footer{max-width:920px;margin:0 auto;padding:0 20px}
+header{padding-top:56px}
+h1{font-size:clamp(1.8rem,6vw,2.6rem);line-height:1.2;margin:0 0 12px}
+h2{font-size:1.4rem;margin:52px 0 4px}
+h3{font-size:1.08rem;margin:0 0 6px;line-height:1.4}
+p{margin:0 0 12px;max-width:62ch}
+.soft{color:var(--soft)}
+a{color:var(--accent);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0 0}
+nav a{border:1px solid var(--line);background:var(--card);border-radius:6px;padding:8px 12px;font-size:.88rem;text-decoration:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:16px;margin-top:16px}
+article{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px}
+article p{font-size:.95rem}
+article{display:flex;flex-direction:column}
+.open{margin-top:auto;padding-top:14px;align-self:flex-start;font-weight:bold;font-size:.95rem}
+.links{display:flex;flex-wrap:wrap;gap:8px 18px}
+.tags{font-size:.82rem;color:var(--soft);margin:0}
+.certs{list-style:none;padding:0;margin:16px 0 12px}
+.certs li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 16px;border-top:1px solid var(--line);padding:12px 0}
+.certs span{color:var(--soft);font-size:.9rem}
+footer{padding-top:40px;padding-bottom:48px;font-size:.88rem;color:var(--soft)}
+</style>
+</head>
+<body>
+<header>
+  <h1>Filippos Sotiropoulos</h1>
+  <p><strong>Cyber Security Analyst at NVISO Security</strong><br>Bachelor in Computer Science, Cardiff Metropolitan University, 2024 to 2028<br>Bachelor of Business Administration, National and Kapodistrian University of Athens, 2020 to 2024<br>Athens, Greece</p>
+  <p>I want to understand computers in depth, from the hardware up to the attacks against them. I like having a red mindset while working on the blue side: thinking about how an attacker would get in helps me see what to look for.</p>
+  <p class="links"><a href="https://github.com/spowk">GitHub</a> <a href="https://www.linkedin.com/in/filippos-sotiropoulos-583518365/">LinkedIn</a> <a href="https://profile.hackthebox.com/profile/019d66d0-bfcd-70bc-8ab8-748da53d2790">Hack The Box</a></p>
+  <nav aria-label="Sections">
+    <a href="#about">My story</a>
+    <a href="#reports">Reports</a>
+    <a href="#investigations">Investigations</a>
+    <a href="#code">Code</a>
+    <a href="#certifications">Certifications</a>
+  </nav>
+</header>
+
+<main>
+<section id="about">
+  <h2>My story</h2>
+  <p>I have been into computers since I was little. As a kid I used to break my toys open, take out the circuit boards and the cables, and try to work out how they did what they did. Not all of the toys survived.</p>
+  <p>That curiosity never left. I am in love with the way information travels as bits, and how so much is built out of something that small. It reminds me of space: it started from one point and has kept expanding ever since. That is how I see computers, as a universe that never stops growing.</p>
+</section>
+
+<section id="reports">
+  <h2>Vulnerability reports</h2>
+  <div class="grid">
+    <article>
+      <h3>NemesIIS, CVE-2026-142748</h3>
+      <p>A walkthrough of an unauthenticated remote code execution flaw in Microsoft IIS and ASP.NET, from my own lab, written for non-technical readers.</p>
+      <p class="tags">Microsoft IIS, 4 pages</p>
+      <a class="open" href="https://www.linkedin.com/feed/update/urn:li:activity:7537940922580332544/" aria-label="Read the report: NemesIIS, CVE-2026-142748">Read the report</a>
+    </article>
+    <article>
+      <h3>PHP2Shell, CVE-2026-109618 and 109619</h3>
+      <p>A PHP vulnerability chain in plain language, with sanitised examples from my isolated lab and a look at what defenders should investigate.</p>
+      <p class="tags">PHP, 16 pages</p>
+      <a class="open" href="https://www.linkedin.com/feed/update/urn:li:activity:7522656542165250048/" aria-label="Read the report: PHP2Shell, CVE-2026-109618 and 109619">Read the report</a>
+    </article>
+  </div>
+</section>
+
+<section id="investigations">
+  <h2>Cloud and incident response</h2>
+  <div class="grid">
+    <article>
+      <h3>AWSRaid Lab</h3>
+      <p>An investigation of a compromised AWS account in Splunk: finding the user, tracing access to S3 storage, a bucket made public, and the new account left behind for persistence.</p>
+      <p class="tags">AWS, Splunk, CyberDefenders lab</p>
+      <a class="open" href="https://medium.com/@f.sotiropoulos/awsraid-lab-508c9f90282b" aria-label="Read the write-up: AWSRaid Lab">Read the write-up</a>
+    </article>
+  </div>
+</section>
+
+<section id="code">
+  <h2>Tools and software</h2>
+  <div class="grid">
+    <article>
+      <h3>Phishing Email Scanner</h3>
+      <p>Follows the links in an email and also the links on the landing page behind them. It compares each file's real signature with the extension it claims, and checks URLs and hashes on VirusTotal.</p>
+      <p class="tags">Python, VirusTotal API</p>
+      <a class="open" href="https://github.com/spowk/phishing-email-scanner-double-check" aria-label="See the code: Phishing Email Scanner">See the code</a>
+    </article>
+    <article>
+      <h3>MovieDB</h3>
+      <p>A university project: a website where users register, search for movies, and leave ratings and reviews.</p>
+      <p class="tags">PHP, MySQL</p>
+      <a class="open" href="https://github.com/spowk/MovieDB" aria-label="See the code: MovieDB">See the code</a>
+    </article>
+  </div>
+</section>
+
+<section id="certifications">
+  <h2>Certifications</h2>
+  <ul class="certs">
+    <li><div>HTB Certified Defensive Security Analyst (CDSA)<br><span>Hack The Box, Dec 2026</span><br><span>Credential ID: HTBCERT-D3274D92A3</span></div> <a href="https://profile.hackthebox.com/profile/019d66d0-bfcd-70bc-8ab8-748da53d2790/certificate/HTBCERT-D3274D92A3" aria-label="Verify HTB Certified Defensive Security Analyst (CDSA)">Verify</a></li>
+    <li><div>IBM QRadar SIEM Foundation<br><span>IBM, Jun 2026</span><br><span>Credential ID: PWID-B0396900</span></div> <a href="https://www.credly.com/badges/e705d5af-7cf7-4739-84af-5ed90c763b41/linked_in_profile" aria-label="Verify IBM QRadar SIEM Foundation">Verify</a></li>
+    <li><div>Blue Team Junior Analyst<br><span>Security Blue Team, Mar 2026</span><br><span>Credential ID: 550167284</span></div></li>
+    <li><div>Introduction to Network Analysis<br><span>Security Blue Team, Mar 2026</span><br><span>Credential ID: 312809760</span></div></li>
+    <li><div>Microsoft Certified: Azure Fundamentals (AZ-900)<br><span>Microsoft, Mar 2026</span><br><span>Credential ID: 7E30BC2C4FB6A80F</span></div> <a href="https://learn.microsoft.com/api/credentials/share/en-gb/FilipposSotiropoulos/7E30BC2C4FB6A80F?sharingId=11603E433252FC62" aria-label="Verify Microsoft Certified: Azure Fundamentals (AZ-900)">Verify</a></li>
+  </ul>
+</section>
+</main>
+
+<footer>All security testing shown here is for learning, in lab environments.</footer>
+</body>
+</html>
