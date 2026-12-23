@@ -35,6 +35,7 @@ article{background:var(--card);border:1px solid var(--line);border-radius:8px;pa
 article p{font-size:.95rem}
 article{display:flex;flex-direction:column}
 .open{margin-top:auto;padding-top:14px;align-self:flex-start;font-weight:bold;font-size:.95rem}
+.job{margin:8px 0 6px;font-size:.95rem}
 .links{display:flex;flex-wrap:wrap;gap:8px 18px}
 .tags{font-size:.82rem;color:var(--soft);margin:0}
 .certs{list-style:none;padding:0;margin:16px 0 12px}
@@ -57,6 +58,7 @@ footer{padding-top:40px;padding-bottom:48px;font-size:.88rem;color:var(--soft)}
     <a href="#reports">Reports</a>
     <a href="#investigations">Investigations</a>
     <a href="#code">Code</a>
+    <a href="#ctfs">CTFs</a>
     <a href="#certifications">Certifications</a>
   </nav>
 </header>
@@ -66,14 +68,15 @@ footer{padding-top:40px;padding-bottom:48px;font-size:.88rem;color:var(--soft)}
   <h2>My story</h2>
   <p>I have been into computers since I was little. As a kid I used to break my toys open, take out the circuit boards and the cables, and try to work out how they did what they did. Not all of the toys survived.</p>
   <p>That curiosity never left. I am in love with the way information travels as bits, and how so much is built out of something that small. It reminds me of space: it started from one point and has kept expanding ever since. That is how I see computers, as a universe that never stops growing.</p>
+  <p>Cyber security feels like a video game to me. I still keep my focus and take it very seriously. It is my ikigai, the Japanese word for a reason to get up in the morning: I love it, I crave it, and it does not feel like work.</p>
 </section>
 
 <section id="experience">
   <h2>Experience</h2>
   <ul class="certs">
-    <li><div>Cyber Security Analyst<br><span>NVISO Security, Athens</span></div> <span>Aug 2026 to present</span></li>
-    <li><div>System Administrator<br><span>IBS LTD, Piraeus</span></div> <span>Nov 2025 to Jul 2026</span></li>
-    <li><div>IT Support Specialist<br><span>T.B.S. s.a., Athens</span></div> <span>Jul 2025 to Nov 2025</span></li>
+    <li><div>Cyber Security Analyst<br><span>NVISO Security, Athens</span><p class="job">SOC work that goes past triage. I triage alerts, investigate them in depth and write the reports. I also have light exposure to OT (Operational Technology), from the SOC analyst side.</p><p class="tags">Elastic and Kibana, SentinelOne, Palo Alto Cortex XDR, Microsoft Azure, Defender for Endpoint, KQL</p></div> <span>Aug 2026 to present</span></li>
+    <li><div>System Administrator<br><span>IBS LTD, Piraeus</span><p class="job">IT support and administration for several client companies, mostly on the software and cloud side. I maintained and upgraded existing servers and infrastructure, including mail, DNS and DHCP servers, and worked on Active Directory and email security. On the hardware side I helped set up servers and connect complete systems, under guidance.</p><p class="tags">Microsoft 365, Azure, Purview, Defender for Endpoint, Active Directory, DNS, DHCP</p></div> <span>Nov 2025 to Jul 2026</span></li>
+    <li><div>IT Support Specialist<br><span>T.B.S. s.a., Athens</span><p class="job">Hands-on support for several client companies, mostly hardware. I set up printers and computers, upgraded memory, replaced graphics cards and found out why a machine would not start. I also did some light work with software and Active Directory.</p><p class="tags">PC hardware, printers, troubleshooting, Active Directory</p></div> <span>Jul 2025 to Nov 2025</span></li>
   </ul>
 </section>
 
@@ -134,6 +137,24 @@ footer{padding-top:40px;padding-bottom:48px;font-size:.88rem;color:var(--soft)}
       <p>A university project: a website where users register, search for movies, and leave ratings and reviews.</p>
       <p class="tags">PHP, MySQL</p>
       <a class="open" href="https://github.com/spowk/MovieDB" aria-label="See the code: MovieDB">See the code</a>
+    </article>
+  </div>
+</section>
+
+<section id="ctfs">
+  <h2>CTFs and practice</h2>
+  <div class="grid">
+    <article>
+      <h3>Hack The Box</h3>
+      <p>I solve CTF (Capture The Flag) challenges and machines regularly, for practice and because I enjoy them. I play as MonkeyDSpowk.</p>
+      <p class="tags">Offensive and defensive security</p>
+      <a class="open" href="https://profile.hackthebox.com/profile/019d66d0-bfcd-70bc-8ab8-748da53d2790" aria-label="See my profile: Hack The Box">See my profile</a>
+    </article>
+    <article>
+      <h3>Dragos CTF</h3>
+      <p>I took part in this yearly online competition about the security of industrial systems. Its challenges cover industrial network traffic, controller programs, Windows logs and digital forensics.</p>
+      <p class="tags">OT, ICS, forensics</p>
+      <a class="open" href="https://www.dragos.com/blog/2026-dragos-capture-the-flag-ctf-competition-summary-results" aria-label="About the competition: Dragos CTF">About the competition</a>
     </article>
   </div>
 </section>
